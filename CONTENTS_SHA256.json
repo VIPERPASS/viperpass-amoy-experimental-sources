@@ -1,0 +1,737 @@
+{
+  "archive": "FONTES_PRE005_SOMENTE_PARA_APROVACAO.zip",
+  "sha256": "a6f8912a92fc92e0686f0507c2ff09e4cccb2abd8443594050ea3c4eb65f0501",
+  "archiveBytes": 2874582,
+  "entries": [
+    {
+      "path": "AAVE_LICENSE_ORIGINAL.md",
+      "bytes": 3935,
+      "sha256": "9783bb0e787eb2f807b87c632b038ac224d1525f801dcbc50ad93e041b1161fa"
+    },
+    {
+      "path": "app/abi.mjs",
+      "bytes": 3481,
+      "sha256": "2312b2b3a94d2f4723a51a8eb0655d2fb12d749e9b2ea88952dfe3d8fec34b85"
+    },
+    {
+      "path": "app/amoy-deployer-dryrun.mjs",
+      "bytes": 7308,
+      "sha256": "902771c008af762fcfd7696557b3757e0e352c6cd321191f0e6e3e9e5ba43459"
+    },
+    {
+      "path": "app/amoy-local-interface.mjs",
+      "bytes": 6874,
+      "sha256": "79c11721b53d2adf8dd74c1f2f5460306d27f3d0deaff13831b1ac1a8f41d8b0"
+    },
+    {
+      "path": "app/amoy-pilot.mjs",
+      "bytes": 6725,
+      "sha256": "a1a285aa005e5f4bc255465f6ea48c8ca9cadc9e0cb5f935953dc578e2d98229"
+    },
+    {
+      "path": "app/amoy-wallet-offline.mjs",
+      "bytes": 2764,
+      "sha256": "2884345877a53d46b72f951ffe330d2039e5e709e868f3f252a947a2543e3b13"
+    },
+    {
+      "path": "app/eip1193-simulation.mjs",
+      "bytes": 6936,
+      "sha256": "19a853f9a8a8a0223f145a67b275044695382fbbfa18c5531d3b9ee3ce9fad99"
+    },
+    {
+      "path": "app/evm.mjs",
+      "bytes": 4875,
+      "sha256": "3bf11777a3e3f5f1b92095be4b4634bed97d6a48cb977c91f665680babefc274"
+    },
+    {
+      "path": "app/monitor-amoy-offline.mjs",
+      "bytes": 3805,
+      "sha256": "7fdfbbac7df816167798ae679a4181c153d5e2b94ddfd2fe1d256681a3c79cb6"
+    },
+    {
+      "path": "app/package-lock.json",
+      "bytes": 9648,
+      "sha256": "c0b54caacb1200787c13e2b5d3d91c02c32c0f5a6e7e77137a3eb8da9c6cff72"
+    },
+    {
+      "path": "app/package.json",
+      "bytes": 507,
+      "sha256": "ec8a4505cf8e65894879557383c1ffe7c85785d3e7e77d76e19c48c8da57a6ef"
+    },
+    {
+      "path": "app/pool.mjs",
+      "bytes": 5701,
+      "sha256": "9397deef7acd6bad05b6254a8bff40807cbb4b2f13e94ce492caacd1e1944f54"
+    },
+    {
+      "path": "app/run-amoy-dryrun.mjs",
+      "bytes": 1352,
+      "sha256": "389ce4096be716bd4e60c6fe8cca30044aebb737c6066121b5fd2966409a151e"
+    },
+    {
+      "path": "contracts/AmoyExperimentalGovernance.sol",
+      "bytes": 3311,
+      "sha256": "9b9ca9366e1be2c8d410bbf46a8a2cf03d5bc56d551978960b307514bf2232e0"
+    },
+    {
+      "path": "contracts/AmoyTestAsset.sol",
+      "bytes": 1997,
+      "sha256": "4de5e0bd4161f193dbc3732ffa7dc5a5ec942831a97854325bb00a2df1969656"
+    },
+    {
+      "path": "contracts/AmoyTestOracle.sol",
+      "bytes": 1156,
+      "sha256": "8eeedf7ec813b9983c9960dbae4e554b7d5e3e4ac7ed168843ddecf30082c55d"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/debug-4.4.3.tgz",
+      "bytes": 13449,
+      "sha256": "89c1ac9c946ee8905a875837114528e97eeae35e03be3190584b2216af43e4a7"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__binarytree-10.2.0.tgz",
+      "bytes": 48516,
+      "sha256": "b4a11139677e2c6c117ebeeaebfd59104a4867954dc560376d7308107dbe95d0"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__block-10.2.0.tgz",
+      "bytes": 92209,
+      "sha256": "64108c1282f5fa4963c1a23c099fe548c3e7dda8c9e70ecc41bda62e61db6e9d"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__common-10.2.0.tgz",
+      "bytes": 100735,
+      "sha256": "47ad1a4b5edee2cf4757986b7fddad8fdf9cbc467565050b50c6797bbbfdeb5f"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__evm-10.2.0.tgz",
+      "bytes": 437686,
+      "sha256": "6028db76547b8bfc21632dd6b71686447a48f624947bdeef79ac4b249975b833"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__mpt-10.2.0.tgz",
+      "bytes": 192313,
+      "sha256": "44761deb39d57a4aefce69c5f2d9e97ed7f192d3edbcbbcfa093a3739c2f7051"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__rlp-10.2.0.tgz",
+      "bytes": 22242,
+      "sha256": "7553a64385ca49246d64a7fd028c0c2100b050a71b91b61780b181db368ede3c"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__statemanager-10.2.0.tgz",
+      "bytes": 189129,
+      "sha256": "ed92285821382f0e1873482acad049d08753c2f1bdca46834e53ce4ec6020704"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__tx-10.2.0.tgz",
+      "bytes": 130875,
+      "sha256": "ea27ba72cc7cf76eb32f18bb41e5a849cd9b79691124ead99386fbe794b8263d"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__util-10.2.0.tgz",
+      "bytes": 168373,
+      "sha256": "7789f49dfa86356ae12486f0685526212a63b423a63e4f5c053603f18603ef30"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ethereumjs__vm-10.2.0.tgz",
+      "bytes": 182075,
+      "sha256": "451d77cff72c763664adbff7b69198ecdeb2bca5edeb63ae8eaacacc9522d46a"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/eventemitter3-5.0.4.tgz",
+      "bytes": 12133,
+      "sha256": "21d4a36175672b9e6640c39a68613af73f9a4c47a4a4da39993e8cd085564eb6"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/js-sdsl__ordered-map-4.4.2.tgz",
+      "bytes": 83958,
+      "sha256": "445977543e62c08dbeb285a177b05d484485bcd4fda80ad5014d29c454f47476"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/js-sha3-0.8.0.tgz",
+      "bytes": 14762,
+      "sha256": "e7553c170ef6c9bdd5ae140bb6216867c671918e6c7bb8b2878ecfd45fd25fa4"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/lru-cache-11.0.2.tgz",
+      "bytes": 181050,
+      "sha256": "2b73e2cb4351c39fb91b66251292b7bb0fabb5a124fef7060d6e1cbe6ed4a7bd"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/ms-2.1.3.tgz",
+      "bytes": 2967,
+      "sha256": "f6616e15e530ed552f9daa2d3ce71963947c6bc7c98c9b64fd3e673fd02622c6"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/noble__curves-2.5.2.tgz",
+      "bytes": 428712,
+      "sha256": "3ff0c93cd8d47161526abf152a3fbdb6abb1aa1ae93b7dd81823c7748fbaf8e1"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_TARBALLS/noble__hashes-2.5.1.tgz",
+      "bytes": 209436,
+      "sha256": "18479df876992847d34781934b9a516afe86288718e34b7b320fbb02a01254ce"
+    },
+    {
+      "path": "DEPENDENCIAS_RUNTIME_VERIFICADAS.json",
+      "bytes": 11768,
+      "sha256": "19795c59b26bc3175af09bee4ba53508488ed914853d98c06b91fa143f487e88"
+    },
+    {
+      "path": "gerar_artifacts.py",
+      "bytes": 704,
+      "sha256": "c985efdd0ecd60f8eca8a5a0aa834ba9bf9f09746838c5eb412e0b7c2519154b"
+    },
+    {
+      "path": "LICENCAS/AGPL-3.0-only.txt",
+      "bytes": 34020,
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee"
+    },
+    {
+      "path": "LICENCAS/GPL-3.0-or-later.txt",
+      "bytes": 34674,
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+    },
+    {
+      "path": "LICENCAS/LGPL-3.0-or-later.txt",
+      "bytes": 42098,
+      "sha256": "996af0513df21f7496288951c41428a03c174e9e4a9d63665c57d670f845ccb1"
+    },
+    {
+      "path": "LICENCAS/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    {
+      "path": "LICENCAS/PROCEDENCIA.json",
+      "bytes": 1061,
+      "sha256": "849ed15f0a3fdaf32f53dd0353572822552422be470860d7450b2dd544bd576b"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/debug/LICENSE",
+      "bytes": 1139,
+      "sha256": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__binarytree/LICENSE",
+      "bytes": 1079,
+      "sha256": "8e9a1e9c6fe0fbefa16e7676f81dc47e90e0979739ec31cc6398bb9bcc8127d1"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__block/LICENSE",
+      "bytes": 16725,
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__common/LICENSE",
+      "bytes": 1068,
+      "sha256": "2a50d5b85df79a0ad844670b1c93fbbbfa2d243e23109ab04c3b273950efa329"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__evm/LICENSE",
+      "bytes": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__mpt/LICENSE",
+      "bytes": 16725,
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__rlp/LICENSE",
+      "bytes": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__statemanager/LICENSE",
+      "bytes": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__tx/LICENSE",
+      "bytes": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__util/LICENSE",
+      "bytes": 16725,
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ethereumjs__vm/LICENSE",
+      "bytes": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/eventemitter3/LICENSE",
+      "bytes": 1082,
+      "sha256": "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/js-sdsl__ordered-map/LICENSE",
+      "bytes": 1067,
+      "sha256": "787684b2059945f845f404340e20c4c8e3f325f4ab7aaeaf8e985f38c8d84658"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/js-sha3/LICENSE.txt",
+      "bytes": 1059,
+      "sha256": "17b4068b7283f1e9a41b196e3662d4b37cf6f3265173622929d352f5ecdda231"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/lru-cache/LICENSE",
+      "bytes": 775,
+      "sha256": "451ec07eeb9c4e1b86de9abdaa426462a8be48f887ec7421cf0bbb9c769555ab"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/ms/license.md",
+      "bytes": 1079,
+      "sha256": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/noble__curves/LICENSE",
+      "bytes": 1109,
+      "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+    },
+    {
+      "path": "LICENCAS_DEPENDENCIAS/noble__hashes/LICENSE",
+      "bytes": 1109,
+      "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+    },
+    {
+      "path": "LICENCAS_FONTES.json",
+      "bytes": 15877,
+      "sha256": "d8e966fb963550b7515734f44ae56a219706f118e6208512cc837b5e236b30db"
+    },
+    {
+      "path": "MANIFESTO_FONTES_PRE005.json",
+      "bytes": 28677,
+      "sha256": "28ccb730a95fed85c9420f96fb8d3db00de644db37a39a813f9a7164fd716784"
+    },
+    {
+      "path": "MATRIZ_ESCOPO_DIREITOS.json",
+      "bytes": 20770,
+      "sha256": "d430a705fdc212d701037959689b6bc35cec24d77a8e89ae959602c06decb027"
+    },
+    {
+      "path": "OFERTA_E_ATRIBUICOES.md",
+      "bytes": 4400,
+      "sha256": "44567cf4570a8042cf1033add4088b006dfa318cbfad0a17c8e43de6909f6b88"
+    },
+    {
+      "path": "PATCHES_E_ORIGINAIS/ORIGINAL_PoolAddressesProvider.sol",
+      "bytes": 8507,
+      "sha256": "8a78b9c123c2c1836af715b1cfa22843853ffff1a53be1f5220c470b4f6576ed"
+    },
+    {
+      "path": "PATCHES_E_ORIGINAIS/ORIGINAL_ValidationLogic.sol",
+      "bytes": 30145,
+      "sha256": "848bb99d61e79369a36b11dcfec61b29a32237f84f5d7ce80437b471dbae67bb"
+    },
+    {
+      "path": "PATCHES_E_ORIGINAIS/PoolAddressesProvider.sol.diff",
+      "bytes": 703,
+      "sha256": "e4659ea30a75ab0ee978fcec962b3a8595b22e1f5894ad239cfc27b092568ebf"
+    },
+    {
+      "path": "PATCHES_E_ORIGINAIS/ValidationLogic.sol.diff",
+      "bytes": 2022,
+      "sha256": "aadbe42dbfe2677e5b8a310ee0ea7d94d28fb63604663768d6ec46e22661c1f6"
+    },
+    {
+      "path": "PATCHES_VIPERPASS.json",
+      "bytes": 1158,
+      "sha256": "c1dfe1eb6fa2c09293d9be2900e22aa746084475461f87da4e014bf6bdb69c6b"
+    },
+    {
+      "path": "README_FONTES_MINUTA.md",
+      "bytes": 2481,
+      "sha256": "7a875e6e783431c73a7ada7cb66c9094f3998c3706334ea035132dd8169f669b"
+    },
+    {
+      "path": "recompilar_fontes.py",
+      "bytes": 1021,
+      "sha256": "8d1ad3cc5b51f3ab2b67b2f6265d6d097e4505a41a02f8b93d9f64d16f502c3e"
+    },
+    {
+      "path": "SBOM_18_DEPENDENCIAS_RUNTIME.json",
+      "bytes": 5818,
+      "sha256": "dbbc51f1fd52d6250d2c06191d27857cc2a3c3e1d95ea549a6f0bf85857bbbaf"
+    },
+    {
+      "path": "STANDARD_INPUT.json",
+      "bytes": 511948,
+      "sha256": "af7a22bc00c23c912fadbe5125a27164c8f38a8c2033c8d90285e7a7987717c7"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/gnosis/contracts/GPv2SafeERC20.sol",
+      "bytes": 4725,
+      "sha256": "1a7d55edfa9e41968b9612187726b504bb9585fb2042a550ded48f775f9b29c3"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/AccessControl.sol",
+      "bytes": 6593,
+      "sha256": "7a9627bf654bdf77f86e5645b2ccfa2b0a35ce61c4defa956c80734d89b56c9d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "bytes": 7381,
+      "sha256": "1cb950c9d451fa88a3fcbec365945024eb7af7d100b240e7ae6ff6b89294188b"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/Context.sol",
+      "bytes": 921,
+      "sha256": "f2a72e63c3136095447fe920396cec17c23edd2b1f86262f4f5816671809dabb"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/ERC165.sol",
+      "bytes": 907,
+      "sha256": "69e7f042345ae6eb9109d17d4634e858263530a2a5febdd90eb81bc4f30e2160"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/IAccessControl.sol",
+      "bytes": 2733,
+      "sha256": "97b5e06fdbc5b747debd184845550ea1ea8dc683e1836e4a93e3e2a1faeb3c9d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/IERC165.sol",
+      "bytes": 768,
+      "sha256": "46a87001ed32ec69d6d6ff29fe34151249555f2b791f8288da482c07c88987ef"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "bytes": 2578,
+      "sha256": "759a199d2ea04216c994204e46efe2bc561b2553ba65e3d2a9cb8c55e2c2a7a9"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/IERC20Detailed.sol",
+      "bytes": 310,
+      "sha256": "3bc1df9e7e55657e2a76ba6b8887e3c72b2a63c6ab8d21ea2f1e210369c5d44d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/Ownable.sol",
+      "bytes": 2104,
+      "sha256": "bee9f99b63186f2ea2a46ceca092eff21b5d70129199e761281fc457eaaca8f5"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/SafeCast.sol",
+      "bytes": 7437,
+      "sha256": "ce6241ee801233bca40aa81549fe7015d3da662e2b9824560523f92e7362f07d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/contracts/Strings.sol",
+      "bytes": 1777,
+      "sha256": "bb5ad44f964a0061536d1d16eb68692ad50533369b593e4146fb34d9789b3da6"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "bytes": 1955,
+      "sha256": "4655b5b3880e338ad1cc345979ac726fa0817d45fba7ca409b0a163c21d5a798"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "bytes": 1227,
+      "sha256": "955c5ec69e6e412810fa12aa619f34d25779212ea4529e2f9d3162348da2bf00"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "bytes": 2248,
+      "sha256": "e8694951e2f96c9e7ee07c48f9f985626e62c3dc8b79743de7df10d107ca9eb5"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "bytes": 1432,
+      "sha256": "f6bee6a43d41542401994344cd2edddcf0ea0f1b6ab65d5bec2a3752d2b64491"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/flashloan/interfaces/IFlashLoanSimpleReceiver.sol",
+      "bytes": 1398,
+      "sha256": "bbb9fdb419e12d987b9cd1ea08f5e4eae905808866698568147c0f575e8b5d69"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IAaveIncentivesController.sol",
+      "bytes": 847,
+      "sha256": "32b0077aa798eb53a41c058e4198d88a8701b8845e4cf959384e0f87cdd82c98"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IACLManager.sol",
+      "bytes": 5463,
+      "sha256": "6bef9ac0f05be4aea1fa324914224d61c5b45f6351e6355ac0dcf41d51bc41a0"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IAToken.sol",
+      "bytes": 5469,
+      "sha256": "733f1d6bb69f95d7a67b2eab85df53f25f63c7de109b673de7159d235488e127"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/ICreditDelegationToken.sol",
+      "bytes": 2020,
+      "sha256": "5cf10936bcef4b5f9fdfd6f04efe508fc4ade98d56a4b9e3458fbe118e2016ba"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IDefaultInterestRateStrategy.sol",
+      "bytes": 3795,
+      "sha256": "5d56681a6e591d4c6cf5244dadddbd5de73e4da1f93d1785f0559d9f6cab726c"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IERC20WithPermit.sol",
+      "bytes": 938,
+      "sha256": "67ef23939d31bc3ed3ca6d92d38645976d66e72ec28555caf2a8a73b6e14cab0"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IInitializableAToken.sol",
+      "bytes": 2041,
+      "sha256": "a5c0f77b8803344e1b74bb6a675e95a7d88a2fe61b32f10bbc5f1da77de577b1"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IInitializableDebtToken.sol",
+      "bytes": 1931,
+      "sha256": "676f0387ccca93e05962a71cf8f5cf5ebb4723c8baafcdaeed5d8992288c9705"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IPool.sol",
+      "bytes": 32693,
+      "sha256": "d708ba2c3cf29fe81083b7b8127ef61b7d750dc017399ebaa2951d6f61a93dda"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IPoolAddressesProvider.sol",
+      "bytes": 8215,
+      "sha256": "419371fd89901f852ad2e6ed2a043c88db00f73394266857ece39e769e2242e4"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IPoolConfigurator.sol",
+      "bytes": 19304,
+      "sha256": "69adccdc37b6401a7e4bd6dde4f3c51224710cf51a430e1f57c5d57c4feb907a"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IPoolDataProvider.sol",
+      "bytes": 8981,
+      "sha256": "c06204e23c9446baf41063aa146f92a0b60f610efc59055988bff3e865c6829f"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IPriceOracleGetter.sol",
+      "bytes": 853,
+      "sha256": "64198de7b821745ac1117500fcee905b1f465ec4911a5a07d494eed98a2b6786"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IPriceOracleSentinel.sol",
+      "bytes": 2198,
+      "sha256": "429da9d61e3981ef6585823e30823512e8026b923e793aff4f2bb63917188d2a"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IReserveInterestRateStrategy.sol",
+      "bytes": 834,
+      "sha256": "4139967edd730d40ae0e3b51a017d58ea0485f66f0577cc66a61d9d4cfd95214"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IScaledBalanceToken.sol",
+      "bytes": 2740,
+      "sha256": "6dbe39f0e2e0855e1fe4d8944a068b365d19132d817e38352011ce865448fc21"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IStableDebtToken.sol",
+      "bytes": 5328,
+      "sha256": "5c942518f9e0999342c51690cab91eef8fd1d3ee8390189950659be0caab3d6b"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/interfaces/IVariableDebtToken.sol",
+      "bytes": 1791,
+      "sha256": "708f7c5c0dae8a706f35ec90ad09044285000e9bf7f6a74f6eebc9cadd348c50"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/misc/AaveProtocolDataProvider.sol",
+      "bytes": 10369,
+      "sha256": "dddfbbed45ab92b51b6cdd6f285acb48069378ac62eff0632e62f76a24221565"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/configuration/ACLManager.sol",
+      "bytes": 4391,
+      "sha256": "749c87b41216d2ec611e4e9a0f8c8174b279b99afee8d25c231a6ac160869154"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/configuration/PoolAddressesProvider.sol",
+      "bytes": 8257,
+      "sha256": "52456d804cab980a551decc398663c45a80c6c886d8d99b8f045043e39311da6"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/aave-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "bytes": 2770,
+      "sha256": "330d6fff526149b9d1880e373ea9fd928fc905ad678f2f36ddd53ef4000341c5"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "bytes": 1070,
+      "sha256": "76377222b9f8f2ea8db65aac0a0d7cc0143175d446b5123f6639739eadfa3986"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/aave-upgradeability/VersionedInitializable.sol",
+      "bytes": 2584,
+      "sha256": "5a49f6c9d9da1e4ccf30c7b62589aecd8556e43719a08191c71a51d6c9220879"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/configuration/ReserveConfiguration.sol",
+      "bytes": 23655,
+      "sha256": "6983afb0b2a021cbf9ebdd88d970a519d90ca3cad3aeae44a38125f293e8df6d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/configuration/UserConfiguration.sol",
+      "bytes": 8807,
+      "sha256": "bf68a592df8e00e42a24076f0e6a925d2486bb6cae02b252ad4f48e116528a5c"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/helpers/Errors.sol",
+      "bytes": 9910,
+      "sha256": "dea1dcf0a8838e7560e03e0f32e4f53c69c98b167b8a44afcd1f0110191e6602"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/helpers/Helpers.sol",
+      "bytes": 814,
+      "sha256": "6bdba56d4c29695a39731bbd22b73c2cf0e29457dffbcaf24eb3877ee83137bc"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/BorrowLogic.sol",
+      "bytes": 13053,
+      "sha256": "70f762de50af5d78be419edb890227d515ab46e820501d52869a2289cebe337f"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/BridgeLogic.sol",
+      "bytes": 5768,
+      "sha256": "591a2113030fd90b68f27520c88bc62a7f31100763a825bd73df43b5692b252c"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/ConfiguratorLogic.sol",
+      "bytes": 8461,
+      "sha256": "9d31de3443d7548d63340773bd473bd1a8b42b4d5e18476e9cbdd496e642d2e0"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/EModeLogic.sol",
+      "bytes": 4344,
+      "sha256": "c724647df857fb60e2209c724cd0991e6b99072953dbbefa116621cd651b2b8d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/FlashLoanLogic.sol",
+      "bytes": 10845,
+      "sha256": "8a581385ba398698b769e333d093410198d95ccbd5d22fafacbb90093f6d5f6d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/GenericLogic.sol",
+      "bytes": 9973,
+      "sha256": "6a5dbf307801b001ae5cd450c7bc6a7c77947b50f4bc29bdb93661ed22ea795b"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/IsolationModeLogic.sol",
+      "bytes": 2731,
+      "sha256": "33ff4d32b603c2dca77d8fc80b638e9d28fa00065c4f98705beeeb3b96e69e31"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/LiquidationLogic.sol",
+      "bytes": 21250,
+      "sha256": "4fecfabd4ebbeccba176f41b3417dd5b3f16d65100d9e9cd373b7ed0dec51d5a"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/PoolLogic.sol",
+      "bytes": 7283,
+      "sha256": "3dc06f065dc46daef019db9d6b5dcf4652303f503adf6373d52cacc1eb937702"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/ReserveLogic.sol",
+      "bytes": 14202,
+      "sha256": "6b827ea494fa5bb1b38fa9e7db973bd0aed0ee3d53677cac950f6614cb8fd0c9"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/SupplyLogic.sol",
+      "bytes": 11636,
+      "sha256": "34a3bed849e77131a6c1f6d2af47614cbfdce3c25eba7b39e60608f79d6b2aa9"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/logic/ValidationLogic.sol",
+      "bytes": 30817,
+      "sha256": "3142c945e0b42c8aef2ea7c4a531df1ae0d93ef326eea90455a59063d4ce944e"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/math/MathUtils.sol",
+      "bytes": 3357,
+      "sha256": "7f73c927e9801debfe0666e2a6364b92f62fd2d58d0c4b485ff04765fd4dc58d"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/math/PercentageMath.sol",
+      "bytes": 2349,
+      "sha256": "6f165ad32ddcc3383cbb611cc3045c1a4bb28f16f83a85015fe202803de0161f"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/math/WadRayMath.sol",
+      "bytes": 4151,
+      "sha256": "fae5b995ec613cc213050c99ea6352c9c18ceebba106d03b1726cfa8f1f0124e"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/types/ConfiguratorInputTypes.sol",
+      "bytes": 947,
+      "sha256": "f56e305810719e321e4585be8c42110a3f0e633c452e640b405a14857d057da9"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/libraries/types/DataTypes.sol",
+      "bytes": 7369,
+      "sha256": "76d90509a0e359b071acd82729c76a406d63f23cfdcc1d60001b939c61efe4a1"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/pool/DefaultReserveInterestRateStrategy.sol",
+      "bytes": 10287,
+      "sha256": "0e5aa1d968ed81567de83660f8335d91b7d62d3d084cae5f40373b26ed0e22f0"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/pool/Pool.sol",
+      "bytes": 21282,
+      "sha256": "7cc29ed1b555fdc9be5574e9967d1637b5b2d5e206def934a742f148d05cfa34"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/pool/PoolConfigurator.sol",
+      "bytes": 19432,
+      "sha256": "53d43f13200d87c4283ae70c3711c88481133eefc0b351962ddee3f6fa419779"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/pool/PoolStorage.sol",
+      "bytes": 2212,
+      "sha256": "4ba0fb4ded5f2ff53bf74a4c78dee2f64ac8502ef2722b3f7a1722107a27a3ca"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/AToken.sol",
+      "bytes": 8295,
+      "sha256": "6485ecb5b73cdfa0b911e94a68a86dedca6122782311080f0683e503eef70651"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/base/DebtTokenBase.sol",
+      "bytes": 3621,
+      "sha256": "83906f39ed25b5d4826db1d502dfef17ac655e9e1ac49d4cd854301ae80e8b04"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/base/EIP712Base.sol",
+      "bytes": 1987,
+      "sha256": "00a6ed8cf0879e5cb0f5020dadfdacccdf511c39e9aa840d519403572a09748c"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/base/IncentivizedERC20.sol",
+      "bytes": 8010,
+      "sha256": "a0c5055c7e8bd100d300ba8ae583c76848bff187e1179971a89534bbcb276ca4"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/base/MintableIncentivizedERC20.sol",
+      "bytes": 2304,
+      "sha256": "78640cfe53cd736c815d844d423a4eafe9d8c4eb52fea880b415cc981a7f50d3"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/base/ScaledBalanceTokenBase.sol",
+      "bytes": 5973,
+      "sha256": "a3099e1cdba22608d9963f21007c6514b157701c2bf27ebce007bb7b4993263f"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/StableDebtToken.sol",
+      "bytes": 13195,
+      "sha256": "bd9809f6135fcc1fac005216ff8d83faa13357ed1c915dab1a1deef03081f636"
+    },
+    {
+      "path": "vendor/aave-v3-core/contracts/protocol/tokenization/VariableDebtToken.sol",
+      "bytes": 5053,
+      "sha256": "d6fb7eb2ccfa7a124d31db2f96381e4f91f270167cc5ecbe7b5a796b15a35ad5"
+    }
+  ]
+}

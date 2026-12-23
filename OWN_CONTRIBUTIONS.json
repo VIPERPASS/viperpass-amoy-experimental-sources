@@ -1,0 +1,92 @@
+{
+  "approved": "2026-12-23",
+  "license": "MIT for own contributions only; original upstream licenses remain",
+  "filesOrDiffs": [
+    {
+      "path": "app/abi.mjs",
+      "bytes": 3481,
+      "sha256": "2312b2b3a94d2f4723a51a8eb0655d2fb12d749e9b2ea88952dfe3d8fec34b85"
+    },
+    {
+      "path": "app/amoy-deployer-dryrun.mjs",
+      "bytes": 7308,
+      "sha256": "902771c008af762fcfd7696557b3757e0e352c6cd321191f0e6e3e9e5ba43459"
+    },
+    {
+      "path": "app/amoy-local-interface.mjs",
+      "bytes": 6874,
+      "sha256": "79c11721b53d2adf8dd74c1f2f5460306d27f3d0deaff13831b1ac1a8f41d8b0"
+    },
+    {
+      "path": "app/amoy-pilot.mjs",
+      "bytes": 6725,
+      "sha256": "a1a285aa005e5f4bc255465f6ea48c8ca9cadc9e0cb5f935953dc578e2d98229"
+    },
+    {
+      "path": "app/amoy-wallet-offline.mjs",
+      "bytes": 2764,
+      "sha256": "2884345877a53d46b72f951ffe330d2039e5e709e868f3f252a947a2543e3b13"
+    },
+    {
+      "path": "app/eip1193-simulation.mjs",
+      "bytes": 6936,
+      "sha256": "19a853f9a8a8a0223f145a67b275044695382fbbfa18c5531d3b9ee3ce9fad99"
+    },
+    {
+      "path": "app/evm.mjs",
+      "bytes": 4875,
+      "sha256": "3bf11777a3e3f5f1b92095be4b4634bed97d6a48cb977c91f665680babefc274"
+    },
+    {
+      "path": "app/monitor-amoy-offline.mjs",
+      "bytes": 3805,
+      "sha256": "7fdfbbac7df816167798ae679a4181c153d5e2b94ddfd2fe1d256681a3c79cb6"
+    },
+    {
+      "path": "app/pool.mjs",
+      "bytes": 5701,
+      "sha256": "9397deef7acd6bad05b6254a8bff40807cbb4b2f13e94ce492caacd1e1944f54"
+    },
+    {
+      "path": "app/run-amoy-dryrun.mjs",
+      "bytes": 1352,
+      "sha256": "389ce4096be716bd4e60c6fe8cca30044aebb737c6066121b5fd2966409a151e"
+    },
+    {
+      "path": "contracts/AmoyExperimentalGovernance.sol",
+      "bytes": 3311,
+      "sha256": "9b9ca9366e1be2c8d410bbf46a8a2cf03d5bc56d551978960b307514bf2232e0"
+    },
+    {
+      "path": "contracts/AmoyTestAsset.sol",
+      "bytes": 1997,
+      "sha256": "4de5e0bd4161f193dbc3732ffa7dc5a5ec942831a97854325bb00a2df1969656"
+    },
+    {
+      "path": "contracts/AmoyTestOracle.sol",
+      "bytes": 1156,
+      "sha256": "8eeedf7ec813b9983c9960dbae4e554b7d5e3e4ac7ed168843ddecf30082c55d"
+    },
+    {
+      "path": "gerar_artifacts.py",
+      "bytes": 704,
+      "sha256": "c985efdd0ecd60f8eca8a5a0aa834ba9bf9f09746838c5eb412e0b7c2519154b"
+    },
+    {
+      "path": "PATCHES_E_ORIGINAIS/PoolAddressesProvider.sol.diff",
+      "bytes": 703,
+      "sha256": "e4659ea30a75ab0ee978fcec962b3a8595b22e1f5894ad239cfc27b092568ebf"
+    },
+    {
+      "path": "PATCHES_E_ORIGINAIS/ValidationLogic.sol.diff",
+      "bytes": 2022,
+      "sha256": "aadbe42dbfe2677e5b8a310ee0ea7d94d28fb63604663768d6ec46e22661c1f6"
+    },
+    {
+      "path": "recompilar_fontes.py",
+      "bytes": 1021,
+      "sha256": "8d1ad3cc5b51f3ab2b67b2f6265d6d097e4505a41a02f8b93d9f64d16f502c3e"
+    }
+  ],
+  "metadataNotices": "Own portions only; no claim to third-party content"
+}
